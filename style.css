@@ -1,0 +1,306 @@
+body{
+    margin: 0;
+    padding: 0;
+    background:linear-gradient(rgba(108, 171, 201, 0.6), rgba(108, 171, 201, 0.6)),url("images/travel-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.navbar{
+background: rgba(0,0,0,0.7);
+backdrop-filter: blur(10px);
+}
+
+.navbar-brand{
+font-size: 30px;
+font-weight: bold;
+}
+
+.nav-link{
+color: rgb(255, 255, 255) !important;
+margin-left: 10px;
+transition: 0.3s;
+}
+
+.nav-link:hover{
+color: #6f88f5 !important;
+}
+
+.title{
+height: 100vh;
+background:
+linear-gradient(rgba(123, 159, 212, 0.5),rgba(123, 159, 212, 0.5)),
+url("images/travel-bg.jpg");
+background-size: cover;
+background-position: center;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+color: white;
+padding: 20px;
+}
+
+.title-content h1{
+font-size: 60px;
+font-weight: bold;
+}
+
+.btn-explore{
+background: #fffefd;
+color: black;
+padding: 14px 30px;
+border-radius: 50px;
+font-weight: bold;
+transition: 0.3s;
+}
+
+.btn-warning{
+    background-color: #4fc3f7 !important;
+    border: none;
+    color: white;
+}
+
+.btn-warning:hover{
+    background-color: #29b6f6 !important;
+}
+
+.section-title{
+text-align: center;
+margin-bottom: 50px;
+}
+
+.section-title h2{
+font-size: 40px;
+font-weight: bold;
+}
+
+.destination-card{
+position: relative;
+overflow: hidden;
+border-radius: 20px;
+cursor: pointer;
+}
+
+.destination-card img{
+width: 100%;
+height: 400px;
+object-fit: cover;
+transition: 0.5s;
+}
+
+.destination-card:hover img{
+transform: scale(1.1);
+}
+
+.destination-overlay{
+position: absolute;
+bottom: 0;
+width: 100%;
+padding: 20px;
+background: linear-gradient(transparent,rgba(0,0,0,0.8));
+color: white;
+}
+
+.destination-info{
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: rgba(0,0,0,0.85);
+color: white;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+padding: 20px;
+opacity: 0;
+transition: 0.4s;
+}
+
+.destination-card:hover .destination-info{
+opacity: 1;
+}
+
+.service-box{
+background: white;
+padding: 40px 20px;
+border-radius: 20px;
+text-align: center;
+transition: 0.3s;
+height: 100%;
+}
+
+.service-box:hover{
+transform: translateY(-10px);
+}
+
+.service-box i{
+font-size: 50px;
+color: #d4d4d3;
+margin-bottom: 20px;
+}
+
+.gallery img{
+width: 100%;
+height: 300px;
+object-fit: cover;
+border-radius: 15px;
+transition: 0.4s;
+}
+
+.gallery img:hover{
+transform: scale(1.05);
+}
+
+.testimonial{
+background: white;
+padding: 30px;
+border-radius: 20px;
+text-align: center;
+height: 100%;
+}
+
+.testimonial img{
+width: 90px;
+height: 90px;
+border-radius: 50%;
+object-fit: cover;
+margin-bottom: 15px;
+}
+
+.newsletter{
+background: #263a58;
+color: white;
+padding: 60px 20px;
+border-radius: 25px;
+}
+
+footer{
+background: #070707;
+color: white;
+padding: 60px 0 20px;
+}
+
+footer a{
+color: #ccc;
+text-decoration: none;
+}
+
+footer a:hover{
+color: #fffffd;
+}
+
+.social-icons a{
+font-size: 25px;
+margin-right: 15px;
+}
+
+@media(max-width: 992px){
+
+.title-content h1{
+font-size: 45px;
+}
+
+.destination-card img{
+height: 320px;
+}
+
+}
+
+@media(max-width: 768px){
+
+.title{
+height: 80vh;
+}
+
+.title-content h1{
+font-size: 35px;
+}
+
+.section-title h2{
+font-size: 30px;
+}
+
+.destination-card img{
+height: 280px;
+}
+
+.gallery img{
+    transition: 0.5s ease;
+    filter: brightness(0.9);
+}
+
+.gallery img:hover{
+    transform: scale(1.08);
+    filter: brightness(1.2);
+}
+
+}
+
+@media(max-width: 576px){
+
+.title-content h1{
+font-size: 28px;
+}
+
+.btn-explore{
+padding: 12px 22px;
+font-size: 14px;
+}
+
+.destination-card img{
+height: 240px;
+}
+
+}
+
+/* ========================= */
+/* ✅ NEW ADD-ONS (DO NOT REMOVE OLD CODE) */
+/* ========================= */
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Fix navbar overlap */
+body {
+    padding-top: 80px;
+}
+
+/* Services section improvement */
+#services {
+    background: rgba(0, 0, 0, 0.4);
+    color: white;
+}
+
+#services .section-title h2 {
+    color: white;
+}
+
+.service-box {
+    background: rgba(255, 255, 255, 0.95);
+    color: black;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.service-box:hover {
+    transform: translateY(-10px);
+    background: #ffffff;
+}
+
+/* Better button hover */
+.btn-explore:hover {
+    background: #eaeaea;
+    transform: scale(1.07);
+    transition: 0.3s ease;
+}
+
+/* Destination card shadow */
+.destination-card {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
